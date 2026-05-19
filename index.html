@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="th">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Smart Elderly Care AI</title>
+
+<link rel="stylesheet"
+href="style.css">
+
+</head>
+
+<body>
+
+<!-- 🔥 Full Screen -->
+
+<div class="app">
+
+    <!-- 🔥 Header -->
+
+    <div class="topbar">
+
+        <h1>
+            🧠 Smart Elderly Care AI
+        </h1>
+
+        <p>
+            ระบบ AI ตรวจจับการล้มผู้สูงอายุ
+        </p>
+
+    </div>
+
+    <!-- 🔥 กล้องเต็มจอ -->
+
+    <div class="camera-wrapper">
+
+        <div class="video-container">
+
+            <video
+            id="video"
+            autoplay
+            playsinline
+            muted>
+            </video>
+
+            <!-- 🦴 Skeleton -->
+
+            <canvas id="canvas"></canvas>
+
+            <!-- 📸 Snapshot -->
+
+            <canvas
+            id="snapshotCanvas"
+            style="display:none">
+            </canvas>
+
+        </div>
+
+        <!-- 🔥 Status -->
+
+        <div class="info-box">
+
+            <div id="status">
+
+                🤖 กำลังโหลด AI...
+
+            </div>
+
+            <div id="datetime">
+
+                📅 Loading...
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- 🔥 Buttons -->
+
+    <div class="buttons">
+
+        <button onclick="enableSound()">
+
+            🔊 เปิดเสียง
+
+        </button>
+
+        <button onclick="stopAlarm()">
+
+            🛑 หยุดเสียง
+
+        </button>
+
+        <button
+        id="homeBtn"
+        onclick="toggleHomeMode()">
+
+            🏠 บ้าน ON
+
+        </button>
+
+        <button
+        id="bathroomBtn"
+        onclick="toggleBathroomMode()">
+
+            🚽 ห้องน้ำ OFF
+
+        </button>
+
+    </div>
+
+    <!-- 🔥 CCTV -->
+
+    <div class="cctv-box">
+
+        <h2>
+            📹 เชื่อม CCTV / IP Camera
+        </h2>
+
+        <input
+        type="text"
+        id="cameraUrl"
+        placeholder="ใส่ URL กล้อง">
+
+        <button onclick="connectCCTV()">
+
+            เชื่อมกล้อง
+
+        </button>
+
+    </div>
+
+    <!-- 🔥 Logs -->
+
+    <div class="log-box">
+
+        <h2>
+            📜 Event Logs
+        </h2>
+
+        <div id="logs"></div>
+
+    </div>
+
+</div>
+
+<!-- 🔥 MediaPipe -->
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/camera_utils/camera_utils.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/drawing_utils/drawing_utils.js"></script>
+
+<script src="https://cdn.jsdelivr.net/npm/@mediapipe/pose/pose.js"></script>
+
+<!-- 🔥 Script -->
+
+<script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,331 @@
+/* 🔥 Smart Elderly Care AI FULL SCREEN */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    background:#0f172a;
+
+    color:white;
+
+    font-family:sans-serif;
+
+    min-height:100vh;
+
+    overflow-x:hidden;
+
+}
+
+.app{
+
+    width:100%;
+
+    min-height:100vh;
+
+    padding:10px;
+
+}
+
+/* 🔥 Header */
+
+.topbar{
+
+    text-align:center;
+
+    margin-bottom:15px;
+
+}
+
+.topbar h1{
+
+    font-size:42px;
+
+    margin-bottom:10px;
+
+}
+
+.topbar p{
+
+    color:#94a3b8;
+
+    font-size:18px;
+
+}
+
+/* 🔥 กล้อง */
+
+.camera-wrapper{
+
+    width:100%;
+
+    background:#111827;
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+}
+
+/* 🔥 พื้นที่กล้อง */
+
+.video-container{
+
+    position:relative;
+
+    width:100%;
+
+    height:100vh;
+
+    overflow:hidden;
+
+    background:black;
+
+}
+
+/* 🔥 Video */
+
+video{
+
+    width:100%;
+
+    height:100vh;
+
+    object-fit:contain;
+
+    display:block;
+
+    background:black;
+
+}
+
+/* 🔥 Skeleton */
+
+canvas{
+
+    position:absolute;
+
+    top:0;
+
+    left:0;
+
+    width:100%;
+
+    height:100vh;
+
+    z-index:10;
+
+    pointer-events:none;
+
+}
+
+/* 🔥 Status */
+
+.info-box{
+
+    background:#1e293b;
+
+    padding:15px;
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+    flex-wrap:wrap;
+
+    gap:10px;
+
+}
+
+#status{
+
+    font-size:26px;
+
+    font-weight:bold;
+
+}
+
+#datetime{
+
+    color:#cbd5e1;
+
+    font-size:18px;
+
+}
+
+/* 🔥 Buttons */
+
+.buttons{
+
+    display:flex;
+
+    gap:15px;
+
+    margin-top:15px;
+
+    flex-wrap:wrap;
+
+    justify-content:center;
+
+}
+
+button{
+
+    padding:15px 25px;
+
+    border:none;
+
+    border-radius:14px;
+
+    font-size:18px;
+
+    font-weight:bold;
+
+    cursor:pointer;
+
+    color:white;
+
+    background:#2563eb;
+
+    transition:0.3s;
+
+}
+
+button:hover{
+
+    transform:scale(1.05);
+
+}
+
+/* 🔥 ปุ่มพิเศษ */
+
+#homeBtn{
+
+    background:green;
+
+}
+
+#bathroomBtn{
+
+    background:red;
+
+}
+
+/* 🔥 CCTV */
+
+.cctv-box{
+
+    margin-top:20px;
+
+    background:#1e293b;
+
+    padding:20px;
+
+    border-radius:20px;
+
+}
+
+.cctv-box h2{
+
+    margin-bottom:15px;
+
+}
+
+.cctv-box input{
+
+    width:100%;
+
+    padding:15px;
+
+    border:none;
+
+    border-radius:12px;
+
+    margin-bottom:15px;
+
+    font-size:16px;
+
+}
+
+/* 🔥 Logs */
+
+.log-box{
+
+    margin-top:20px;
+
+    background:#1e293b;
+
+    padding:20px;
+
+    border-radius:20px;
+
+}
+
+.log-box h2{
+
+    margin-bottom:15px;
+
+}
+
+#logs{
+
+    max-height:250px;
+
+    overflow:auto;
+
+}
+
+.log-item{
+
+    background:#0f172a;
+
+    padding:12px;
+
+    margin-bottom:10px;
+
+    border-radius:12px;
+
+    border-left:5px solid #38bdf8;
+
+}
+
+/* 🔥 มือถือ */
+
+@media(max-width:768px){
+
+    .topbar h1{
+
+        font-size:28px;
+
+    }
+
+    .video-container{
+
+        height:75vh;
+
+    }
+
+    video{
+
+        height:75vh;
+
+    }
+
+    canvas{
+
+        height:75vh;
+
+    }
+
+    button{
+
+        width:100%;
+
+    }
+
+}
